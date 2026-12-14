@@ -1,0 +1,6 @@
+## Interface: 120100, 16001, 11509
+## Title: Auto Find Herbs
+## Notes: Turns Find Herbs on when you log in, reload, or come back from the dead, if no other tracking is on.
+## Version: 1.0.0
+## SavedVariablesPerCharacter: AutoFindHerbsDB
+AutoFindHerbs.lua
